@@ -1,9 +1,5 @@
 {
-<<<<<<< HEAD
   "name": "test-react",
-=======
-  "name": "vite-project",
->>>>>>> a21fb15 (web3.0)
   "private": true,
   "version": "0.0.0",
   "type": "module",
